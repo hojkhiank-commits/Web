@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>كل عام وأنتِ بخير 🎉</title>
+  </title>HAPPY BIRTHDAY MY LOVE </title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -92,13 +92,13 @@
 <body>
   <div class="card">
     <div class="emoji">🎂</div>
-    <h1>كل عام وأنتِ بخير!</h1>
+    <h1> كل عام وأنتِ بخير فهودي !</h1>
     <p>
       يوم ميلاد سعيد مليء بالفرح، الضحك، وتحقيق كل الأمنيات الجميلة.
     </p>
-    <button onclick="celebrate()">اضغطي للمفاجأة ✨</button>
+    <button onclick="celebrate()">press here ✨</button>
     <div id="wish">
-      أتمنى لكِ سنة جديدة كلها توفيق وسعادة وأيام حلوة تشبه قلبك 💖🎉
+      أتمنى لكِ سنة جديدة كلها توفيق وسعادة وأيام حلوة تشبه قلبك 💖
     </div>
   </div>
 
